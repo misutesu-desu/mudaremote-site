@@ -9,6 +9,7 @@ Static site for [MudaRemote](https://github.com/misutesu-desu/MudaRemote). Plain
 | `index.html` | Home |
 | `pricing.html` | Plans, comparison, refunds summary |
 | `free.html` | Free version and download steps |
+| `guides/mudae-24-7.html` | Guide to running the bot all day |
 | `terms.html`, `refund.html`, `privacy.html` | Legal |
 | `tr/index.html`, `tr/pricing.html` | Turkish versions |
 | `404.html` | Not found page, uses root paths so it works at any depth |

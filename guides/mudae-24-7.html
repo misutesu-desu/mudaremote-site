@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to run a Mudae bot 24/7 · MudaRemote</title>
+<meta name="description" content="Two ways to keep Mudae rolling all day: leave MudaRemote open on a PC or phone for free, or run it in the cloud with your PC off.">
+<meta name="theme-color" content="#111b28">
+<link rel="canonical" href="https://mudaremote.misutesu.com/guides/mudae-24-7.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="MudaRemote">
+<meta property="og:title" content="How to run a Mudae bot 24/7">
+<meta property="og:description" content="Leave MudaRemote open on your own device for free, or run it in the cloud with your PC off.">
+<meta property="og:url" content="https://mudaremote.misutesu.com/guides/mudae-24-7.html">
+<meta property="og:image" content="https://mudaremote.misutesu.com/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The MudaRemote preset editor on Windows">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/pro.css">
+</head>
+<body class="guide-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="../"><img src="../assets/icon-64.webp" alt="" width="34" height="34">MudaRemote</a>
+    <nav aria-label="Main">
+      <a href="../free.html">Free</a>
+      <a href="../pro.html">Pro</a>
+      <a href="../pricing.html">Plans</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap guide-layout">
+  <nav class="guide-toc" aria-label="On this page">
+    <p>On this page</p>
+    <ul>
+      <li><a href="#risk-h">Ban risk</a></li>
+      <li><a href="#local-h">On your own device</a></li>
+      <li><a href="#cloud-h">In the cloud</a></li>
+      <li><a href="#compare-h">Which one to pick</a></li>
+    </ul>
+  </nav>
+  <article class="guide">
+    <h1>How to run a Mudae bot 24/7</h1>
+    <p>Mudae keeps resetting while you sleep. By default you get new rolls every hour and a new claim every 3 hours, so a bot that stops with your PC misses most of the day.</p>
+    <p>You can leave MudaRemote open on a device that stays on, which is free, or run it on our server.</p>
+    <figure class="day">
+      <div class="day-row">
+        <p class="day-name">PC on from 18:00 to midnight</p>
+        <p class="day-count">6 roll resets, 2 claim resets</p>
+        <div class="day-bar day-evening" aria-hidden="true"></div>
+      </div>
+      <div class="day-row">
+        <p class="day-name">Bot running all day</p>
+        <p class="day-count">24 roll resets, 8 claim resets</p>
+        <div class="day-bar" aria-hidden="true"></div>
+      </div>
+      <div class="day-hours" aria-hidden="true"><span>00</span><span>06</span><span>12</span><span>18</span><span>24</span></div>
+      <figcaption>Counted with Mudae's default timers. Your server may use different ones, <code>$tu</code> shows yours.</figcaption>
+    </figure>
+
+    <section aria-labelledby="risk-h">
+      <h2 id="risk-h">Your account can get banned</h2>
+        <p>MudaRemote is a self-bot, it logs in as your own Discord account. Discord prohibits that and can terminate the account, whether the bot runs at home or in the cloud. <a href="https://support.discord.com/hc/en-us/articles/115002192352-Automated-User-Accounts-Self-Bots">Read Discord's policy</a>.</p>
+        <p>Don't use an account you can't afford to lose.</p>
+    </section>
+
+    <section aria-labelledby="local-h">
+      <h2 id="local-h">Keep it running on your own device</h2>
+        <p>The free app has no time limit. If your PC already stays on all day, this is all you need.</p>
+        <h3>On Windows</h3>
+        <ol>
+          <li>Download <a href="https://github.com/misutesu-desu/MudaRemote/releases/latest/download/MudaRemote.exe">MudaRemote.exe</a>, put it in its own folder and open it.</li>
+          <li>Go through <strong>Quick Setup</strong>, then select <strong>Save &amp; Start Bot</strong>.</li>
+          <li>Open the power settings in Windows and set sleep to <strong>Never</strong> while plugged in. The screen can still turn off.</li>
+        </ol>
+        <p>On a laptop, closing the lid usually puts it to sleep too. You can change that in the same settings or leave the lid open.</p>
+        <h3>On Android</h3>
+        <p>An old phone on a charger works. Get the APK from the <a href="../free.html">free version page</a> and keep the app's notification enabled. If Android stops the bot in the background, turn off battery optimization for MudaRemote.</p>
+    </section>
+
+    <section aria-labelledby="cloud-h">
+      <h2 id="cloud-h">Run it in the cloud with your PC off</h2>
+        <p>MudaRemote Pro runs the same bot on a server. You set it up from Windows once, then the PC can be off.</p>
+        <ol>
+          <li>Install Pro from the <a href="https://github.com/misutesu-desu/MudaRemote-Pro-Releases/releases/latest">latest release</a>. The file is called <code>MudaRemotePro-Setup</code>.</li>
+          <li>Open the <strong>Account</strong> tab and select <strong>Create account</strong>. Your 14-day trial starts here.</li>
+          <li>Set up a preset for your account and channel, or use one you already have.</li>
+          <li>In the <strong>Cloud</strong> tab, choose that preset, select <strong>Add cloud bot</strong>, then <strong>Start</strong>.</li>
+          <li>Stop the same preset on your PC so two bots don't roll on one account.</li>
+        </ol>
+        <p>When you come back, the <strong>Activity</strong> tab shows what it rolled, claimed and missed.</p>
+        <p>The server needs your Discord token to log in as you. It's stored encrypted and removed when you remove the bot. If you don't want your token on someone else's server, stay with the free app. The <a href="../privacy.html">privacy page</a> lists everything Pro stores.</p>
+    </section>
+
+    <section aria-labelledby="compare-h">
+      <h2 id="compare-h">Which one to pick</h2>
+        <table>
+          <thead><tr><td></td><th scope="col">Your device</th><th scope="col">Cloud</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Price</th><td>Free</td><td>14 days free with 1 bot, then from $5 a month for up to 5</td></tr>
+            <tr><th scope="row">PC off</th><td>Bot stops</td><td>Bot keeps running</td></tr>
+            <tr><th scope="row">Discord token</th><td>Stays with you</td><td>Encrypted on our server</td></tr>
+            <tr><th scope="row">Set up from</th><td>Windows or Android</td><td>Windows</td></tr>
+          </tbody>
+        </table>
+        <p>Start with the free app if you've never used MudaRemote. The preset you make there can move to the cloud later.</p>
+        <div class="guide-actions">
+          <a class="button" href="../pro.html#setup">Try the cloud for 14 days</a>
+          <a href="../free.html">Get the free app</a>
+        </div>
+    </section>
+  </article>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <a class="brand" href="../"><img src="../assets/icon-64.webp" alt="" width="34" height="34">MudaRemote</a>
+    <nav aria-label="Footer">
+      <a href="../free.html">Free version</a>
+      <a href="https://discord.gg/4WHXkDzuZx">Discord</a>
+      <a href="../privacy.html">Privacy</a>
+      <a href="../terms.html">Terms</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
